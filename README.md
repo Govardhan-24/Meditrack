@@ -126,7 +126,7 @@ MediTrack/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/sreepuli/Meditrack.git
+   git clone https://github.com/Govardhan-24/Meditrack.git
    cd Meditrack
    ```
 
@@ -285,12 +285,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🐛 Bug Reports & Feature Requests
 
-Found a bug or have a feature request? Please open an issue on our [GitHub Issues](https://github.com/sreepuli/Meditrack/issues) page.
+Found a bug or have a feature request? Please open an issue on our [GitHub Issues](https://github.com/Govardhan-24/Meditrack/issues) page.
 
 ## 📧 Contact & Support
 
-- **GitHub**: [@sreepuli](https://github.com/sreepuli)
-- **Repository**: [MediTrack](https://github.com/sreepuli/Meditrack)
+- **GitHub**: [@Govardhan-24](https://github.com/Govardhan-24)
+- **Repository**: [MediTrack](https://github.com/Govardhan-24/Meditrack)
 
 ## 🙏 Acknowledgments
 
